@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Customer Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Customer Dashboard</h1>
+    <button id="logoutBtn" style="float:right;">🚪 Logout</button>
+
+    <h2>Send Money</h2>
+    <form id="transferForm">
+      <div class="form-group">
+        <label for="recipient">Recipient:</label>
+        <select id="recipient" required>
+          <option value="">-- Select a user --</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="transferAmount">Amount (₹):</label>
+        <input type="number" id="transferAmount" min="1" step="any" placeholder="Amount" required />
+      </div>
+      <button type="submit">Send Money</button>
+    </form>
+  </div>
+
+  <script src="https://unpkg.com/jwt-decode@3.1.2/build/jwt-decode.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/customer.js"></script>
+</body>
+</html>

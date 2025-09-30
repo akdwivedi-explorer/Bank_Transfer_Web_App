@@ -1,0 +1,53 @@
+Simple Bank Transfer System - Backend Guide
+
+This project covers the backend development for a web-based banking application using Node.js, Express, and MongoDB. The frontend (HTML, CSS, JS) is pre-built.
+
+Our goal is to create a secure API to handle user accounts, authentication, and financial transactions.
+
+Development Steps:
+
+1.  Project Setup(not needed on our platform):
+       Initialize a Node.js project (`npm init`).
+       Install dependencies: `express`, `mongoose`, `dotenv`, `bcrypt`, `jsonwebtoken`, `body-parser`.
+       Set up the main `server.js` file to connect to MongoDB and start the Express server.
+
+2.  Database Modeling:
+       Create a `User` model to store user data (name, email, password, role, balance).
+       Create a `Transaction` model to log every money transfer (sender, recipient, amount, timestamp).
+
+3.  Authentication System (JWT):
+       Build the `/auth/register` and `/auth/login` API endpoints.
+       The login route will generate a secure JSON Web Token (JWT) upon successful authentication.
+       Create a middleware function to protect specific routes by verifying the JWT from incoming requests.
+
+4.  Core API Logic:
+       Create an endpoint for customers to get a list of other users.
+       Build the `/transfer` endpoint to handle money transfers between users, using a database transaction for safety.
+       Create a protected, admin-only endpoint to retrieve the full history of all transactions for auditing.
+
+
+Folder Structure:
+.
+├── middleware
+│   └── authMiddleware.js
+├── models
+│   ├── Transaction.js
+│   └── User.js
+├── node_modules/
+├── public(frontend part)
+│   ├.....
+├── routes
+│   ├── authMiddleware.js
+│   ├── authRoutes.js
+│   └── paymentRoutes.js
+├── .env
+├── intro.txt
+├── package-lock.json
+├── package.json
+└── server.js
+
+
+
+
+Note:
+To run this file you can put your mongoURI in the .env file given.

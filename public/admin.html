@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome Admin</h1>
+    <button id="logoutBtn" style="float:right;">🚪 Logout</button>
+
+    <!-- The H2 text will be dynamically changed by admin.js -->
+    <h2>Loading Transactions...</h2>
+
+    <!-- This is the list where the transaction logs will be inserted by admin.js -->
+    <ul id="allPayments"></ul>
+  </div>
+
+  <!-- The script tags MUST be in this order -->
+  <!-- 1. The jwt-decode library for reading tokens -->
+  <script src="https://unpkg.com/jwt-decode@3.1.2/build/jwt-decode.js"></script>
+  
+  <!-- 2. Your shared API helper functions -->
+  <script src="js/api.js"></script>
+  
+  <!-- 3. The script specific to this page -->
+  <script src="js/admin.js"></script>
+</body>
+</html>
